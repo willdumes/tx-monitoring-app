@@ -1,0 +1,2642 @@
+[
+  {
+    "id": "tx_0193",
+    "userId": "user_002",
+    "amount": 48.94,
+    "category": "restaurants",
+    "merchant": "Chipotle",
+    "date": "2026-01-31"
+  },
+  {
+    "id": "tx_0207",
+    "userId": "user_002",
+    "amount": 39.98,
+    "category": "restaurants",
+    "merchant": "Chipotle",
+    "date": "2026-01-31"
+  },
+  {
+    "id": "tx_0278",
+    "userId": "user_002",
+    "amount": 28.21,
+    "category": "entertainment",
+    "merchant": "Netflix",
+    "date": "2026-01-31"
+  },
+  {
+    "id": "tx_0045",
+    "userId": "user_001",
+    "amount": 29.13,
+    "category": "restaurants",
+    "merchant": "Sweetgreen",
+    "date": "2026-02-01"
+  },
+  {
+    "id": "tx_0062",
+    "userId": "user_001",
+    "amount": 28.08,
+    "category": "gas",
+    "merchant": "Shell",
+    "date": "2026-02-01"
+  },
+  {
+    "id": "tx_0089",
+    "userId": "user_001",
+    "amount": 146.84,
+    "category": "utilities",
+    "merchant": "Verizon",
+    "date": "2026-02-01"
+  },
+  {
+    "id": "tx_0183",
+    "userId": "user_002",
+    "amount": 42.83,
+    "category": "restaurants",
+    "merchant": "Panera",
+    "date": "2026-02-01"
+  },
+  {
+    "id": "tx_0204",
+    "userId": "user_002",
+    "amount": 41.74,
+    "category": "restaurants",
+    "merchant": "Panera",
+    "date": "2026-02-01"
+  },
+  {
+    "id": "tx_0022",
+    "userId": "user_001",
+    "amount": 101.37,
+    "category": "groceries",
+    "merchant": "Costco",
+    "date": "2026-02-02"
+  },
+  {
+    "id": "tx_0030",
+    "userId": "user_001",
+    "amount": 102.73,
+    "category": "groceries",
+    "merchant": "Costco",
+    "date": "2026-02-02"
+  },
+  {
+    "id": "tx_0126",
+    "userId": "user_001",
+    "amount": 26.96,
+    "category": "entertainment",
+    "merchant": "Netflix",
+    "date": "2026-02-03"
+  },
+  {
+    "id": "tx_0150",
+    "userId": "user_001",
+    "amount": 11.85,
+    "category": "coffee",
+    "merchant": "Starbucks",
+    "date": "2026-02-03"
+  },
+  {
+    "id": "tx_0187",
+    "userId": "user_002",
+    "amount": 57.32,
+    "category": "restaurants",
+    "merchant": "Chipotle",
+    "date": "2026-02-03"
+  },
+  {
+    "id": "tx_0255",
+    "userId": "user_002",
+    "amount": 174.39,
+    "category": "utilities",
+    "merchant": "Comcast",
+    "date": "2026-02-03"
+  },
+  {
+    "id": "tx_0121",
+    "userId": "user_001",
+    "amount": 29.79,
+    "category": "entertainment",
+    "merchant": "Ticketmaster",
+    "date": "2026-02-04"
+  },
+  {
+    "id": "tx_0122",
+    "userId": "user_001",
+    "amount": 31.85,
+    "category": "entertainment",
+    "merchant": "AMC",
+    "date": "2026-02-04"
+  },
+  {
+    "id": "tx_0025",
+    "userId": "user_001",
+    "amount": 117.49,
+    "category": "groceries",
+    "merchant": "Costco",
+    "date": "2026-02-05"
+  },
+  {
+    "id": "tx_0115",
+    "userId": "user_001",
+    "amount": 24.64,
+    "category": "entertainment",
+    "merchant": "Spotify",
+    "date": "2026-02-05"
+  },
+  {
+    "id": "tx_0139",
+    "userId": "user_001",
+    "amount": 9.68,
+    "category": "coffee",
+    "merchant": "Starbucks",
+    "date": "2026-02-05"
+  },
+  {
+    "id": "tx_0239",
+    "userId": "user_002",
+    "amount": 196.66,
+    "category": "utilities",
+    "merchant": "Verizon",
+    "date": "2026-02-05"
+  },
+  {
+    "id": "tx_0149",
+    "userId": "user_001",
+    "amount": 8.97,
+    "category": "coffee",
+    "merchant": "Starbucks",
+    "date": "2026-02-06"
+  },
+  {
+    "id": "tx_0237",
+    "userId": "user_002",
+    "amount": 180.9,
+    "category": "utilities",
+    "merchant": "Comcast",
+    "date": "2026-02-06"
+  },
+  {
+    "id": "tx_0244",
+    "userId": "user_002",
+    "amount": 155.69,
+    "category": "utilities",
+    "merchant": "AT&T",
+    "date": "2026-02-06"
+  },
+  {
+    "id": "tx_0293",
+    "userId": "user_002",
+    "amount": 10.67,
+    "category": "coffee",
+    "merchant": "Peet's",
+    "date": "2026-02-06"
+  },
+  {
+    "id": "tx_0041",
+    "userId": "user_001",
+    "amount": 52.4,
+    "category": "restaurants",
+    "merchant": "Chipotle",
+    "date": "2026-02-07"
+  },
+  {
+    "id": "tx_0093",
+    "userId": "user_001",
+    "amount": 168.38,
+    "category": "utilities",
+    "merchant": "Verizon",
+    "date": "2026-02-07"
+  },
+  {
+    "id": "tx_0095",
+    "userId": "user_001",
+    "amount": 157.23,
+    "category": "utilities",
+    "merchant": "Comcast",
+    "date": "2026-02-07"
+  },
+  {
+    "id": "tx_0202",
+    "userId": "user_002",
+    "amount": 53.08,
+    "category": "restaurants",
+    "merchant": "Cheesecake Factory",
+    "date": "2026-02-07"
+  },
+  {
+    "id": "tx_0320",
+    "userId": "user_002",
+    "amount": 13.41,
+    "category": "coffee",
+    "merchant": "Starbucks",
+    "date": "2026-02-07"
+  },
+  {
+    "id": "tx_0159",
+    "userId": "user_002",
+    "amount": 110.6,
+    "category": "groceries",
+    "merchant": "Whole Foods",
+    "date": "2026-02-08"
+  },
+  {
+    "id": "tx_0067",
+    "userId": "user_001",
+    "amount": 18.55,
+    "category": "gas",
+    "merchant": "Exxon",
+    "date": "2026-02-09"
+  },
+  {
+    "id": "tx_0130",
+    "userId": "user_001",
+    "amount": 38.03,
+    "category": "entertainment",
+    "merchant": "Netflix",
+    "date": "2026-02-09"
+  },
+  {
+    "id": "tx_0272",
+    "userId": "user_002",
+    "amount": 25.13,
+    "category": "entertainment",
+    "merchant": "Ticketmaster",
+    "date": "2026-02-09"
+  },
+  {
+    "id": "tx_0302",
+    "userId": "user_002",
+    "amount": 7.99,
+    "category": "coffee",
+    "merchant": "Blue Bottle",
+    "date": "2026-02-09"
+  },
+  {
+    "id": "tx_0120",
+    "userId": "user_001",
+    "amount": 25.75,
+    "category": "entertainment",
+    "merchant": "AMC",
+    "date": "2026-02-10"
+  },
+  {
+    "id": "tx_0165",
+    "userId": "user_002",
+    "amount": 142.77,
+    "category": "groceries",
+    "merchant": "Trader Joe's",
+    "date": "2026-02-10"
+  },
+  {
+    "id": "tx_0178",
+    "userId": "user_002",
+    "amount": 166.31,
+    "category": "groceries",
+    "merchant": "Costco",
+    "date": "2026-02-10"
+  },
+  {
+    "id": "tx_0200",
+    "userId": "user_002",
+    "amount": 43.12,
+    "category": "restaurants",
+    "merchant": "Chipotle",
+    "date": "2026-02-10"
+  },
+  {
+    "id": "tx_0310",
+    "userId": "user_002",
+    "amount": 8.71,
+    "category": "coffee",
+    "merchant": "Starbucks",
+    "date": "2026-02-10"
+  },
+  {
+    "id": "tx_0007",
+    "userId": "user_001",
+    "amount": 95.03,
+    "category": "groceries",
+    "merchant": "Trader Joe's",
+    "date": "2026-02-11"
+  },
+  {
+    "id": "tx_0042",
+    "userId": "user_001",
+    "amount": 49.9,
+    "category": "restaurants",
+    "merchant": "Olive Garden",
+    "date": "2026-02-11"
+  },
+  {
+    "id": "tx_0083",
+    "userId": "user_001",
+    "amount": 32.09,
+    "category": "gas",
+    "merchant": "Exxon",
+    "date": "2026-02-11"
+  },
+  {
+    "id": "tx_0096",
+    "userId": "user_001",
+    "amount": 135.92,
+    "category": "utilities",
+    "merchant": "Comcast",
+    "date": "2026-02-11"
+  },
+  {
+    "id": "tx_0290",
+    "userId": "user_002",
+    "amount": 13.9,
+    "category": "entertainment",
+    "merchant": "AMC",
+    "date": "2026-02-11"
+  },
+  {
+    "id": "tx_0017",
+    "userId": "user_001",
+    "amount": 134.26,
+    "category": "groceries",
+    "merchant": "Trader Joe's",
+    "date": "2026-02-12"
+  },
+  {
+    "id": "tx_0047",
+    "userId": "user_001",
+    "amount": 56.67,
+    "category": "restaurants",
+    "merchant": "Olive Garden",
+    "date": "2026-02-12"
+  },
+  {
+    "id": "tx_0219",
+    "userId": "user_002",
+    "amount": 50.57,
+    "category": "gas",
+    "merchant": "Shell",
+    "date": "2026-02-12"
+  },
+  {
+    "id": "tx_0246",
+    "userId": "user_002",
+    "amount": 183.63,
+    "category": "utilities",
+    "merchant": "Verizon",
+    "date": "2026-02-12"
+  },
+  {
+    "id": "tx_0003",
+    "userId": "user_001",
+    "amount": 116.38,
+    "category": "groceries",
+    "merchant": "Costco",
+    "date": "2026-02-13"
+  },
+  {
+    "id": "tx_0055",
+    "userId": "user_001",
+    "amount": 52.09,
+    "category": "restaurants",
+    "merchant": "Cheesecake Factory",
+    "date": "2026-02-13"
+  },
+  {
+    "id": "tx_0084",
+    "userId": "user_001",
+    "amount": 19.25,
+    "category": "gas",
+    "merchant": "Chevron",
+    "date": "2026-02-13"
+  },
+  {
+    "id": "tx_0116",
+    "userId": "user_001",
+    "amount": 42.64,
+    "category": "entertainment",
+    "merchant": "Spotify",
+    "date": "2026-02-13"
+  },
+  {
+    "id": "tx_0213",
+    "userId": "user_002",
+    "amount": 58.83,
+    "category": "gas",
+    "merchant": "Chevron",
+    "date": "2026-02-13"
+  },
+  {
+    "id": "tx_0074",
+    "userId": "user_001",
+    "amount": 18.82,
+    "category": "gas",
+    "merchant": "Shell",
+    "date": "2026-02-14"
+  },
+  {
+    "id": "tx_0102",
+    "userId": "user_001",
+    "amount": 210.19,
+    "category": "utilities",
+    "merchant": "Verizon",
+    "date": "2026-02-14"
+  },
+  {
+    "id": "tx_0140",
+    "userId": "user_001",
+    "amount": 3.27,
+    "category": "coffee",
+    "merchant": "Blue Bottle",
+    "date": "2026-02-14"
+  },
+  {
+    "id": "tx_0171",
+    "userId": "user_002",
+    "amount": 112.58,
+    "category": "groceries",
+    "merchant": "Whole Foods",
+    "date": "2026-02-14"
+  },
+  {
+    "id": "tx_0088",
+    "userId": "user_001",
+    "amount": 153.29,
+    "category": "utilities",
+    "merchant": "PG&E",
+    "date": "2026-02-15"
+  },
+  {
+    "id": "tx_0209",
+    "userId": "user_002",
+    "amount": 45.12,
+    "category": "gas",
+    "merchant": "Exxon",
+    "date": "2026-02-15"
+  },
+  {
+    "id": "tx_0274",
+    "userId": "user_002",
+    "amount": 34.13,
+    "category": "entertainment",
+    "merchant": "Spotify",
+    "date": "2026-02-15"
+  },
+  {
+    "id": "tx_0050",
+    "userId": "user_001",
+    "amount": 81.76,
+    "category": "restaurants",
+    "merchant": "Panera",
+    "date": "2026-02-16"
+  },
+  {
+    "id": "tx_0143",
+    "userId": "user_001",
+    "amount": 8.57,
+    "category": "coffee",
+    "merchant": "Peet's",
+    "date": "2026-02-16"
+  },
+  {
+    "id": "tx_0210",
+    "userId": "user_002",
+    "amount": 41.8,
+    "category": "gas",
+    "merchant": "Chevron",
+    "date": "2026-02-16"
+  },
+  {
+    "id": "tx_0316",
+    "userId": "user_002",
+    "amount": 10.91,
+    "category": "coffee",
+    "merchant": "Peet's",
+    "date": "2026-02-16"
+  },
+  {
+    "id": "tx_0013",
+    "userId": "user_001",
+    "amount": 110.28,
+    "category": "groceries",
+    "merchant": "Costco",
+    "date": "2026-02-17"
+  },
+  {
+    "id": "tx_0259",
+    "userId": "user_002",
+    "amount": 188.4,
+    "category": "utilities",
+    "merchant": "Comcast",
+    "date": "2026-02-17"
+  },
+  {
+    "id": "tx_0275",
+    "userId": "user_002",
+    "amount": 24.3,
+    "category": "entertainment",
+    "merchant": "AMC",
+    "date": "2026-02-17"
+  },
+  {
+    "id": "tx_0023",
+    "userId": "user_001",
+    "amount": 105.93,
+    "category": "groceries",
+    "merchant": "Costco",
+    "date": "2026-02-19"
+  },
+  {
+    "id": "tx_0223",
+    "userId": "user_002",
+    "amount": 34.66,
+    "category": "gas",
+    "merchant": "Chevron",
+    "date": "2026-02-19"
+  },
+  {
+    "id": "tx_0294",
+    "userId": "user_002",
+    "amount": 12.47,
+    "category": "coffee",
+    "merchant": "Blue Bottle",
+    "date": "2026-02-19"
+  },
+  {
+    "id": "tx_0008",
+    "userId": "user_001",
+    "amount": 120.07,
+    "category": "groceries",
+    "merchant": "Costco",
+    "date": "2026-02-20"
+  },
+  {
+    "id": "tx_0068",
+    "userId": "user_001",
+    "amount": 15.71,
+    "category": "gas",
+    "merchant": "Shell",
+    "date": "2026-02-20"
+  },
+  {
+    "id": "tx_0226",
+    "userId": "user_002",
+    "amount": 42.57,
+    "category": "gas",
+    "merchant": "Chevron",
+    "date": "2026-02-20"
+  },
+  {
+    "id": "tx_0034",
+    "userId": "user_001",
+    "amount": 54.41,
+    "category": "restaurants",
+    "merchant": "Panera",
+    "date": "2026-02-21"
+  },
+  {
+    "id": "tx_0113",
+    "userId": "user_001",
+    "amount": 18.38,
+    "category": "entertainment",
+    "merchant": "Ticketmaster",
+    "date": "2026-02-21"
+  },
+  {
+    "id": "tx_0242",
+    "userId": "user_002",
+    "amount": 195.54,
+    "category": "utilities",
+    "merchant": "Verizon",
+    "date": "2026-02-21"
+  },
+  {
+    "id": "tx_0257",
+    "userId": "user_002",
+    "amount": 144.68,
+    "category": "utilities",
+    "merchant": "AT&T",
+    "date": "2026-02-21"
+  },
+  {
+    "id": "tx_0296",
+    "userId": "user_002",
+    "amount": 11.26,
+    "category": "coffee",
+    "merchant": "Starbucks",
+    "date": "2026-02-21"
+  },
+  {
+    "id": "tx_0106",
+    "userId": "user_001",
+    "amount": 125.44,
+    "category": "utilities",
+    "merchant": "AT&T",
+    "date": "2026-02-22"
+  },
+  {
+    "id": "tx_0127",
+    "userId": "user_001",
+    "amount": 41.31,
+    "category": "entertainment",
+    "merchant": "Ticketmaster",
+    "date": "2026-02-22"
+  },
+  {
+    "id": "tx_0158",
+    "userId": "user_002",
+    "amount": 68.36,
+    "category": "groceries",
+    "merchant": "Whole Foods",
+    "date": "2026-02-22"
+  },
+  {
+    "id": "tx_0196",
+    "userId": "user_002",
+    "amount": 25.03,
+    "category": "restaurants",
+    "merchant": "Chipotle",
+    "date": "2026-02-22"
+  },
+  {
+    "id": "tx_0039",
+    "userId": "user_001",
+    "amount": 80.63,
+    "category": "restaurants",
+    "merchant": "Sweetgreen",
+    "date": "2026-02-23"
+  },
+  {
+    "id": "tx_0073",
+    "userId": "user_001",
+    "amount": 17.6,
+    "category": "gas",
+    "merchant": "Shell",
+    "date": "2026-02-23"
+  },
+  {
+    "id": "tx_0295",
+    "userId": "user_002",
+    "amount": 7.93,
+    "category": "coffee",
+    "merchant": "Peet's",
+    "date": "2026-02-23"
+  },
+  {
+    "id": "tx_0304",
+    "userId": "user_002",
+    "amount": 10.08,
+    "category": "coffee",
+    "merchant": "Peet's",
+    "date": "2026-02-23"
+  },
+  {
+    "id": "tx_0057",
+    "userId": "user_001",
+    "amount": 71.98,
+    "category": "restaurants",
+    "merchant": "Olive Garden",
+    "date": "2026-02-24"
+  },
+  {
+    "id": "tx_0261",
+    "userId": "user_002",
+    "amount": 148.96,
+    "category": "utilities",
+    "merchant": "PG&E",
+    "date": "2026-02-24"
+  },
+  {
+    "id": "tx_0119",
+    "userId": "user_001",
+    "amount": 26.65,
+    "category": "entertainment",
+    "merchant": "Spotify",
+    "date": "2026-02-25"
+  },
+  {
+    "id": "tx_0288",
+    "userId": "user_002",
+    "amount": 42.68,
+    "category": "entertainment",
+    "merchant": "Ticketmaster",
+    "date": "2026-02-25"
+  },
+  {
+    "id": "tx_0026",
+    "userId": "user_001",
+    "amount": 120.74,
+    "category": "groceries",
+    "merchant": "Whole Foods",
+    "date": "2026-02-26"
+  },
+  {
+    "id": "tx_0072",
+    "userId": "user_001",
+    "amount": 20.63,
+    "category": "gas",
+    "merchant": "Exxon",
+    "date": "2026-02-26"
+  },
+  {
+    "id": "tx_0090",
+    "userId": "user_001",
+    "amount": 90.96,
+    "category": "utilities",
+    "merchant": "Verizon",
+    "date": "2026-02-26"
+  },
+  {
+    "id": "tx_0109",
+    "userId": "user_001",
+    "amount": 202.19,
+    "category": "utilities",
+    "merchant": "Comcast",
+    "date": "2026-02-26"
+  },
+  {
+    "id": "tx_0192",
+    "userId": "user_002",
+    "amount": 47.46,
+    "category": "restaurants",
+    "merchant": "Sweetgreen",
+    "date": "2026-02-26"
+  },
+  {
+    "id": "tx_0117",
+    "userId": "user_001",
+    "amount": 25.69,
+    "category": "entertainment",
+    "merchant": "Ticketmaster",
+    "date": "2026-02-27"
+  },
+  {
+    "id": "tx_0214",
+    "userId": "user_002",
+    "amount": 38.9,
+    "category": "gas",
+    "merchant": "Chevron",
+    "date": "2026-02-27"
+  },
+  {
+    "id": "tx_0220",
+    "userId": "user_002",
+    "amount": 43.4,
+    "category": "gas",
+    "merchant": "Exxon",
+    "date": "2026-02-27"
+  },
+  {
+    "id": "tx_0277",
+    "userId": "user_002",
+    "amount": 12.35,
+    "category": "entertainment",
+    "merchant": "AMC",
+    "date": "2026-02-27"
+  },
+  {
+    "id": "tx_0071",
+    "userId": "user_001",
+    "amount": 27.26,
+    "category": "gas",
+    "merchant": "Chevron",
+    "date": "2026-02-28"
+  },
+  {
+    "id": "tx_0086",
+    "userId": "user_001",
+    "amount": 161.27,
+    "category": "utilities",
+    "merchant": "AT&T",
+    "date": "2026-02-28"
+  },
+  {
+    "id": "tx_0097",
+    "userId": "user_001",
+    "amount": 158.52,
+    "category": "utilities",
+    "merchant": "AT&T",
+    "date": "2026-02-28"
+  },
+  {
+    "id": "tx_0124",
+    "userId": "user_001",
+    "amount": 28.25,
+    "category": "entertainment",
+    "merchant": "AMC",
+    "date": "2026-02-28"
+  },
+  {
+    "id": "tx_0133",
+    "userId": "user_001",
+    "amount": 5.29,
+    "category": "coffee",
+    "merchant": "Peet's",
+    "date": "2026-02-28"
+  },
+  {
+    "id": "tx_0224",
+    "userId": "user_002",
+    "amount": 46.16,
+    "category": "gas",
+    "merchant": "Shell",
+    "date": "2026-02-28"
+  },
+  {
+    "id": "tx_0229",
+    "userId": "user_002",
+    "amount": 47.01,
+    "category": "gas",
+    "merchant": "Chevron",
+    "date": "2026-02-28"
+  },
+  {
+    "id": "tx_0005",
+    "userId": "user_001",
+    "amount": 95.47,
+    "category": "groceries",
+    "merchant": "Whole Foods",
+    "date": "2026-03-01"
+  },
+  {
+    "id": "tx_0136",
+    "userId": "user_001",
+    "amount": 7.97,
+    "category": "coffee",
+    "merchant": "Blue Bottle",
+    "date": "2026-03-01"
+  },
+  {
+    "id": "tx_0254",
+    "userId": "user_002",
+    "amount": 158.49,
+    "category": "utilities",
+    "merchant": "PG&E",
+    "date": "2026-03-01"
+  },
+  {
+    "id": "tx_0292",
+    "userId": "user_002",
+    "amount": 10.02,
+    "category": "coffee",
+    "merchant": "Peet's",
+    "date": "2026-03-01"
+  },
+  {
+    "id": "tx_0036",
+    "userId": "user_001",
+    "amount": 29.11,
+    "category": "restaurants",
+    "merchant": "Chipotle",
+    "date": "2026-03-02"
+  },
+  {
+    "id": "tx_0107",
+    "userId": "user_001",
+    "amount": 88.42,
+    "category": "utilities",
+    "merchant": "Verizon",
+    "date": "2026-03-02"
+  },
+  {
+    "id": "tx_0141",
+    "userId": "user_001",
+    "amount": 14.15,
+    "category": "coffee",
+    "merchant": "Blue Bottle",
+    "date": "2026-03-02"
+  },
+  {
+    "id": "tx_0168",
+    "userId": "user_002",
+    "amount": 108.42,
+    "category": "groceries",
+    "merchant": "Costco",
+    "date": "2026-03-02"
+  },
+  {
+    "id": "tx_0319",
+    "userId": "user_002",
+    "amount": 13.84,
+    "category": "coffee",
+    "merchant": "Starbucks",
+    "date": "2026-03-02"
+  },
+  {
+    "id": "tx_0037",
+    "userId": "user_001",
+    "amount": 37.55,
+    "category": "restaurants",
+    "merchant": "Cheesecake Factory",
+    "date": "2026-03-04"
+  },
+  {
+    "id": "tx_0170",
+    "userId": "user_002",
+    "amount": 97.9,
+    "category": "groceries",
+    "merchant": "Trader Joe's",
+    "date": "2026-03-04"
+  },
+  {
+    "id": "tx_0080",
+    "userId": "user_001",
+    "amount": 24.2,
+    "category": "gas",
+    "merchant": "Exxon",
+    "date": "2026-03-05"
+  },
+  {
+    "id": "tx_0110",
+    "userId": "user_001",
+    "amount": 37.45,
+    "category": "entertainment",
+    "merchant": "Netflix",
+    "date": "2026-03-05"
+  },
+  {
+    "id": "tx_0129",
+    "userId": "user_001",
+    "amount": 30.04,
+    "category": "entertainment",
+    "merchant": "Ticketmaster",
+    "date": "2026-03-05"
+  },
+  {
+    "id": "tx_0176",
+    "userId": "user_002",
+    "amount": 138.71,
+    "category": "groceries",
+    "merchant": "Whole Foods",
+    "date": "2026-03-05"
+  },
+  {
+    "id": "tx_0011",
+    "userId": "user_001",
+    "amount": 112.82,
+    "category": "groceries",
+    "merchant": "Whole Foods",
+    "date": "2026-03-06"
+  },
+  {
+    "id": "tx_0173",
+    "userId": "user_002",
+    "amount": 142.92,
+    "category": "groceries",
+    "merchant": "Whole Foods",
+    "date": "2026-03-06"
+  },
+  {
+    "id": "tx_0301",
+    "userId": "user_002",
+    "amount": 11.14,
+    "category": "coffee",
+    "merchant": "Starbucks",
+    "date": "2026-03-06"
+  },
+  {
+    "id": "tx_0326",
+    "userId": "user_002",
+    "amount": 9.25,
+    "category": "coffee",
+    "merchant": "Starbucks",
+    "date": "2026-03-06"
+  },
+  {
+    "id": "tx_0185",
+    "userId": "user_002",
+    "amount": 35.68,
+    "category": "restaurants",
+    "merchant": "Cheesecake Factory",
+    "date": "2026-03-07"
+  },
+  {
+    "id": "tx_0263",
+    "userId": "user_002",
+    "amount": 165.78,
+    "category": "utilities",
+    "merchant": "Verizon",
+    "date": "2026-03-08"
+  },
+  {
+    "id": "tx_0128",
+    "userId": "user_001",
+    "amount": 21.25,
+    "category": "entertainment",
+    "merchant": "Netflix",
+    "date": "2026-03-09"
+  },
+  {
+    "id": "tx_0222",
+    "userId": "user_002",
+    "amount": 43.49,
+    "category": "gas",
+    "merchant": "Exxon",
+    "date": "2026-03-09"
+  },
+  {
+    "id": "tx_0225",
+    "userId": "user_002",
+    "amount": 63.22,
+    "category": "gas",
+    "merchant": "Shell",
+    "date": "2026-03-09"
+  },
+  {
+    "id": "tx_0241",
+    "userId": "user_002",
+    "amount": 129.33,
+    "category": "utilities",
+    "merchant": "Comcast",
+    "date": "2026-03-09"
+  },
+  {
+    "id": "tx_0250",
+    "userId": "user_002",
+    "amount": 151.68,
+    "category": "utilities",
+    "merchant": "AT&T",
+    "date": "2026-03-09"
+  },
+  {
+    "id": "tx_0307",
+    "userId": "user_002",
+    "amount": 6.97,
+    "category": "coffee",
+    "merchant": "Peet's",
+    "date": "2026-03-09"
+  },
+  {
+    "id": "tx_0245",
+    "userId": "user_002",
+    "amount": 182.79,
+    "category": "utilities",
+    "merchant": "Comcast",
+    "date": "2026-03-10"
+  },
+  {
+    "id": "tx_0313",
+    "userId": "user_002",
+    "amount": 5.89,
+    "category": "coffee",
+    "merchant": "Peet's",
+    "date": "2026-03-10"
+  },
+  {
+    "id": "tx_0009",
+    "userId": "user_001",
+    "amount": 118.27,
+    "category": "groceries",
+    "merchant": "Costco",
+    "date": "2026-03-11"
+  },
+  {
+    "id": "tx_0058",
+    "userId": "user_001",
+    "amount": 110.93,
+    "category": "restaurants",
+    "merchant": "Cheesecake Factory",
+    "date": "2026-03-11"
+  },
+  {
+    "id": "tx_0075",
+    "userId": "user_001",
+    "amount": 13.8,
+    "category": "gas",
+    "merchant": "Shell",
+    "date": "2026-03-11"
+  },
+  {
+    "id": "tx_0087",
+    "userId": "user_001",
+    "amount": 144.34,
+    "category": "utilities",
+    "merchant": "PG&E",
+    "date": "2026-03-11"
+  },
+  {
+    "id": "tx_0094",
+    "userId": "user_001",
+    "amount": 145.27,
+    "category": "utilities",
+    "merchant": "PG&E",
+    "date": "2026-03-11"
+  },
+  {
+    "id": "tx_0240",
+    "userId": "user_002",
+    "amount": 161.45,
+    "category": "utilities",
+    "merchant": "AT&T",
+    "date": "2026-03-11"
+  },
+  {
+    "id": "tx_0303",
+    "userId": "user_002",
+    "amount": 8.4,
+    "category": "coffee",
+    "merchant": "Starbucks",
+    "date": "2026-03-11"
+  },
+  {
+    "id": "tx_0112",
+    "userId": "user_001",
+    "amount": 46.08,
+    "category": "entertainment",
+    "merchant": "Spotify",
+    "date": "2026-03-12"
+  },
+  {
+    "id": "tx_0190",
+    "userId": "user_002",
+    "amount": 43.86,
+    "category": "restaurants",
+    "merchant": "Chipotle",
+    "date": "2026-03-12"
+  },
+  {
+    "id": "tx_0199",
+    "userId": "user_002",
+    "amount": 67.36,
+    "category": "restaurants",
+    "merchant": "Chipotle",
+    "date": "2026-03-12"
+  },
+  {
+    "id": "tx_0323",
+    "userId": "user_002",
+    "amount": 12.33,
+    "category": "coffee",
+    "merchant": "Blue Bottle",
+    "date": "2026-03-12"
+  },
+  {
+    "id": "tx_0016",
+    "userId": "user_001",
+    "amount": 98.41,
+    "category": "groceries",
+    "merchant": "Whole Foods",
+    "date": "2026-03-13"
+  },
+  {
+    "id": "tx_0038",
+    "userId": "user_001",
+    "amount": 39.27,
+    "category": "restaurants",
+    "merchant": "Panera",
+    "date": "2026-03-13"
+  },
+  {
+    "id": "tx_0146",
+    "userId": "user_001",
+    "amount": 12.43,
+    "category": "coffee",
+    "merchant": "Blue Bottle",
+    "date": "2026-03-13"
+  },
+  {
+    "id": "tx_0161",
+    "userId": "user_002",
+    "amount": 110.39,
+    "category": "groceries",
+    "merchant": "Safeway",
+    "date": "2026-03-13"
+  },
+  {
+    "id": "tx_0208",
+    "userId": "user_002",
+    "amount": 50.5,
+    "category": "restaurants",
+    "merchant": "Sweetgreen",
+    "date": "2026-03-13"
+  },
+  {
+    "id": "tx_0211",
+    "userId": "user_002",
+    "amount": 52.47,
+    "category": "gas",
+    "merchant": "Shell",
+    "date": "2026-03-13"
+  },
+  {
+    "id": "tx_0002",
+    "userId": "user_001",
+    "amount": 115.28,
+    "category": "groceries",
+    "merchant": "Safeway",
+    "date": "2026-03-14"
+  },
+  {
+    "id": "tx_0006",
+    "userId": "user_001",
+    "amount": 128.11,
+    "category": "groceries",
+    "merchant": "Trader Joe's",
+    "date": "2026-03-14"
+  },
+  {
+    "id": "tx_0056",
+    "userId": "user_001",
+    "amount": 37.2,
+    "category": "restaurants",
+    "merchant": "Sweetgreen",
+    "date": "2026-03-14"
+  },
+  {
+    "id": "tx_0218",
+    "userId": "user_002",
+    "amount": 64.22,
+    "category": "gas",
+    "merchant": "Exxon",
+    "date": "2026-03-14"
+  },
+  {
+    "id": "tx_0249",
+    "userId": "user_002",
+    "amount": 180.29,
+    "category": "utilities",
+    "merchant": "PG&E",
+    "date": "2026-03-14"
+  },
+  {
+    "id": "tx_0281",
+    "userId": "user_002",
+    "amount": 23.44,
+    "category": "entertainment",
+    "merchant": "AMC",
+    "date": "2026-03-14"
+  },
+  {
+    "id": "tx_0238",
+    "userId": "user_002",
+    "amount": 183.32,
+    "category": "utilities",
+    "merchant": "PG&E",
+    "date": "2026-03-15"
+  },
+  {
+    "id": "tx_0267",
+    "userId": "user_002",
+    "amount": 28.53,
+    "category": "entertainment",
+    "merchant": "AMC",
+    "date": "2026-03-15"
+  },
+  {
+    "id": "tx_0033",
+    "userId": "user_001",
+    "amount": 64.63,
+    "category": "restaurants",
+    "merchant": "Olive Garden",
+    "date": "2026-03-16"
+  },
+  {
+    "id": "tx_0147",
+    "userId": "user_001",
+    "amount": 14.2,
+    "category": "coffee",
+    "merchant": "Blue Bottle",
+    "date": "2026-03-16"
+  },
+  {
+    "id": "tx_0163",
+    "userId": "user_002",
+    "amount": 44.96,
+    "category": "groceries",
+    "merchant": "Whole Foods",
+    "date": "2026-03-16"
+  },
+  {
+    "id": "tx_0271",
+    "userId": "user_002",
+    "amount": 21.02,
+    "category": "entertainment",
+    "merchant": "AMC",
+    "date": "2026-03-16"
+  },
+  {
+    "id": "tx_0318",
+    "userId": "user_002",
+    "amount": 9.84,
+    "category": "coffee",
+    "merchant": "Peet's",
+    "date": "2026-03-16"
+  },
+  {
+    "id": "tx_0206",
+    "userId": "user_002",
+    "amount": 36.03,
+    "category": "restaurants",
+    "merchant": "Chipotle",
+    "date": "2026-03-17"
+  },
+  {
+    "id": "tx_0217",
+    "userId": "user_002",
+    "amount": 51.91,
+    "category": "gas",
+    "merchant": "Exxon",
+    "date": "2026-03-17"
+  },
+  {
+    "id": "tx_0234",
+    "userId": "user_002",
+    "amount": 48.21,
+    "category": "gas",
+    "merchant": "Shell",
+    "date": "2026-03-17"
+  },
+  {
+    "id": "tx_0243",
+    "userId": "user_002",
+    "amount": 129.13,
+    "category": "utilities",
+    "merchant": "Comcast",
+    "date": "2026-03-17"
+  },
+  {
+    "id": "tx_0253",
+    "userId": "user_002",
+    "amount": 165.45,
+    "category": "utilities",
+    "merchant": "Comcast",
+    "date": "2026-03-17"
+  },
+  {
+    "id": "tx_0078",
+    "userId": "user_001",
+    "amount": 29.55,
+    "category": "gas",
+    "merchant": "Shell",
+    "date": "2026-03-18"
+  },
+  {
+    "id": "tx_0232",
+    "userId": "user_002",
+    "amount": 59.63,
+    "category": "gas",
+    "merchant": "Chevron",
+    "date": "2026-03-18"
+  },
+  {
+    "id": "tx_0235",
+    "userId": "user_002",
+    "amount": 182.67,
+    "category": "utilities",
+    "merchant": "AT&T",
+    "date": "2026-03-18"
+  },
+  {
+    "id": "tx_0205",
+    "userId": "user_002",
+    "amount": 61.3,
+    "category": "restaurants",
+    "merchant": "Cheesecake Factory",
+    "date": "2026-03-19"
+  },
+  {
+    "id": "tx_0059",
+    "userId": "user_001",
+    "amount": 37.69,
+    "category": "restaurants",
+    "merchant": "Olive Garden",
+    "date": "2026-03-20"
+  },
+  {
+    "id": "tx_0201",
+    "userId": "user_002",
+    "amount": 50.88,
+    "category": "restaurants",
+    "merchant": "Sweetgreen",
+    "date": "2026-03-20"
+  },
+  {
+    "id": "tx_0315",
+    "userId": "user_002",
+    "amount": 8.64,
+    "category": "coffee",
+    "merchant": "Starbucks",
+    "date": "2026-03-20"
+  },
+  {
+    "id": "tx_0044",
+    "userId": "user_001",
+    "amount": 60.72,
+    "category": "restaurants",
+    "merchant": "Chipotle",
+    "date": "2026-03-21"
+  },
+  {
+    "id": "tx_0064",
+    "userId": "user_001",
+    "amount": 11.38,
+    "category": "gas",
+    "merchant": "Chevron",
+    "date": "2026-03-21"
+  },
+  {
+    "id": "tx_0069",
+    "userId": "user_001",
+    "amount": 34.56,
+    "category": "gas",
+    "merchant": "Shell",
+    "date": "2026-03-21"
+  },
+  {
+    "id": "tx_0148",
+    "userId": "user_001",
+    "amount": 11.34,
+    "category": "coffee",
+    "merchant": "Blue Bottle",
+    "date": "2026-03-21"
+  },
+  {
+    "id": "tx_0174",
+    "userId": "user_002",
+    "amount": 79.26,
+    "category": "groceries",
+    "merchant": "Trader Joe's",
+    "date": "2026-03-21"
+  },
+  {
+    "id": "tx_0180",
+    "userId": "user_002",
+    "amount": 46.72,
+    "category": "restaurants",
+    "merchant": "Chipotle",
+    "date": "2026-03-21"
+  },
+  {
+    "id": "tx_0230",
+    "userId": "user_002",
+    "amount": 41.29,
+    "category": "gas",
+    "merchant": "Chevron",
+    "date": "2026-03-21"
+  },
+  {
+    "id": "tx_0286",
+    "userId": "user_002",
+    "amount": 27.97,
+    "category": "entertainment",
+    "merchant": "Spotify",
+    "date": "2026-03-21"
+  },
+  {
+    "id": "tx_0321",
+    "userId": "user_002",
+    "amount": 10.84,
+    "category": "coffee",
+    "merchant": "Starbucks",
+    "date": "2026-03-21"
+  },
+  {
+    "id": "tx_0019",
+    "userId": "user_001",
+    "amount": 103.52,
+    "category": "groceries",
+    "merchant": "Safeway",
+    "date": "2026-03-22"
+  },
+  {
+    "id": "tx_0021",
+    "userId": "user_001",
+    "amount": 122.47,
+    "category": "groceries",
+    "merchant": "Safeway",
+    "date": "2026-03-22"
+  },
+  {
+    "id": "tx_0027",
+    "userId": "user_001",
+    "amount": 111.8,
+    "category": "groceries",
+    "merchant": "Costco",
+    "date": "2026-03-22"
+  },
+  {
+    "id": "tx_0160",
+    "userId": "user_002",
+    "amount": 118.8,
+    "category": "groceries",
+    "merchant": "Trader Joe's",
+    "date": "2026-03-22"
+  },
+  {
+    "id": "tx_0227",
+    "userId": "user_002",
+    "amount": 46.53,
+    "category": "gas",
+    "merchant": "Chevron",
+    "date": "2026-03-22"
+  },
+  {
+    "id": "tx_0085",
+    "userId": "user_001",
+    "amount": 14.84,
+    "category": "gas",
+    "merchant": "Shell",
+    "date": "2026-03-25"
+  },
+  {
+    "id": "tx_0099",
+    "userId": "user_001",
+    "amount": 138.63,
+    "category": "utilities",
+    "merchant": "Verizon",
+    "date": "2026-03-25"
+  },
+  {
+    "id": "tx_0156",
+    "userId": "user_002",
+    "amount": 119.6,
+    "category": "groceries",
+    "merchant": "Costco",
+    "date": "2026-03-25"
+  },
+  {
+    "id": "tx_0035",
+    "userId": "user_001",
+    "amount": 54.76,
+    "category": "restaurants",
+    "merchant": "Panera",
+    "date": "2026-03-26"
+  },
+  {
+    "id": "tx_0221",
+    "userId": "user_002",
+    "amount": 49.24,
+    "category": "gas",
+    "merchant": "Exxon",
+    "date": "2026-03-26"
+  },
+  {
+    "id": "tx_0306",
+    "userId": "user_002",
+    "amount": 8.47,
+    "category": "coffee",
+    "merchant": "Peet's",
+    "date": "2026-03-26"
+  },
+  {
+    "id": "tx_0054",
+    "userId": "user_001",
+    "amount": 30.43,
+    "category": "restaurants",
+    "merchant": "Olive Garden",
+    "date": "2026-03-27"
+  },
+  {
+    "id": "tx_0152",
+    "userId": "user_002",
+    "amount": 122.73,
+    "category": "groceries",
+    "merchant": "Safeway",
+    "date": "2026-03-27"
+  },
+  {
+    "id": "tx_0264",
+    "userId": "user_002",
+    "amount": 166.34,
+    "category": "utilities",
+    "merchant": "PG&E",
+    "date": "2026-03-27"
+  },
+  {
+    "id": "tx_0048",
+    "userId": "user_001",
+    "amount": 51.77,
+    "category": "restaurants",
+    "merchant": "Chipotle",
+    "date": "2026-03-28"
+  },
+  {
+    "id": "tx_0134",
+    "userId": "user_001",
+    "amount": 9.58,
+    "category": "coffee",
+    "merchant": "Blue Bottle",
+    "date": "2026-03-28"
+  },
+  {
+    "id": "tx_0188",
+    "userId": "user_002",
+    "amount": 53.61,
+    "category": "restaurants",
+    "merchant": "Chipotle",
+    "date": "2026-03-28"
+  },
+  {
+    "id": "tx_0231",
+    "userId": "user_002",
+    "amount": 67.93,
+    "category": "gas",
+    "merchant": "Exxon",
+    "date": "2026-03-28"
+  },
+  {
+    "id": "tx_0258",
+    "userId": "user_002",
+    "amount": 183.28,
+    "category": "utilities",
+    "merchant": "PG&E",
+    "date": "2026-03-28"
+  },
+  {
+    "id": "tx_0020",
+    "userId": "user_001",
+    "amount": 118.99,
+    "category": "groceries",
+    "merchant": "Whole Foods",
+    "date": "2026-03-29"
+  },
+  {
+    "id": "tx_0104",
+    "userId": "user_001",
+    "amount": 106.27,
+    "category": "utilities",
+    "merchant": "AT&T",
+    "date": "2026-03-29"
+  },
+  {
+    "id": "tx_0179",
+    "userId": "user_002",
+    "amount": 46.61,
+    "category": "groceries",
+    "merchant": "Trader Joe's",
+    "date": "2026-03-29"
+  },
+  {
+    "id": "tx_0212",
+    "userId": "user_002",
+    "amount": 51.77,
+    "category": "gas",
+    "merchant": "Chevron",
+    "date": "2026-03-29"
+  },
+  {
+    "id": "tx_0314",
+    "userId": "user_002",
+    "amount": 14.32,
+    "category": "coffee",
+    "merchant": "Starbucks",
+    "date": "2026-03-29"
+  },
+  {
+    "id": "tx_0111",
+    "userId": "user_001",
+    "amount": 12.7,
+    "category": "entertainment",
+    "merchant": "Spotify",
+    "date": "2026-03-30"
+  },
+  {
+    "id": "tx_0228",
+    "userId": "user_002",
+    "amount": 50.75,
+    "category": "gas",
+    "merchant": "Chevron",
+    "date": "2026-03-30"
+  },
+  {
+    "id": "tx_0028",
+    "userId": "user_001",
+    "amount": 103.94,
+    "category": "groceries",
+    "merchant": "Trader Joe's",
+    "date": "2026-03-31"
+  },
+  {
+    "id": "tx_0046",
+    "userId": "user_001",
+    "amount": 46.32,
+    "category": "restaurants",
+    "merchant": "Olive Garden",
+    "date": "2026-03-31"
+  },
+  {
+    "id": "tx_0105",
+    "userId": "user_001",
+    "amount": 152.71,
+    "category": "utilities",
+    "merchant": "PG&E",
+    "date": "2026-03-31"
+  },
+  {
+    "id": "tx_0166",
+    "userId": "user_002",
+    "amount": 125.38,
+    "category": "groceries",
+    "merchant": "Costco",
+    "date": "2026-03-31"
+  },
+  {
+    "id": "tx_0299",
+    "userId": "user_002",
+    "amount": 6.06,
+    "category": "coffee",
+    "merchant": "Peet's",
+    "date": "2026-03-31"
+  },
+  {
+    "id": "tx_0018",
+    "userId": "user_001",
+    "amount": 125.41,
+    "category": "groceries",
+    "merchant": "Costco",
+    "date": "2026-04-01"
+  },
+  {
+    "id": "tx_0051",
+    "userId": "user_001",
+    "amount": 62.95,
+    "category": "restaurants",
+    "merchant": "Chipotle",
+    "date": "2026-04-01"
+  },
+  {
+    "id": "tx_0065",
+    "userId": "user_001",
+    "amount": 21.26,
+    "category": "gas",
+    "merchant": "Exxon",
+    "date": "2026-04-01"
+  },
+  {
+    "id": "tx_0248",
+    "userId": "user_002",
+    "amount": 168.36,
+    "category": "utilities",
+    "merchant": "PG&E",
+    "date": "2026-04-01"
+  },
+  {
+    "id": "tx_0312",
+    "userId": "user_002",
+    "amount": 10.82,
+    "category": "coffee",
+    "merchant": "Blue Bottle",
+    "date": "2026-04-01"
+  },
+  {
+    "id": "tx_0012",
+    "userId": "user_001",
+    "amount": 112.9,
+    "category": "groceries",
+    "merchant": "Costco",
+    "date": "2026-04-02"
+  },
+  {
+    "id": "tx_0123",
+    "userId": "user_001",
+    "amount": 29.13,
+    "category": "entertainment",
+    "merchant": "Ticketmaster",
+    "date": "2026-04-02"
+  },
+  {
+    "id": "tx_0138",
+    "userId": "user_001",
+    "amount": 8.02,
+    "category": "coffee",
+    "merchant": "Blue Bottle",
+    "date": "2026-04-02"
+  },
+  {
+    "id": "tx_0186",
+    "userId": "user_002",
+    "amount": 52.64,
+    "category": "restaurants",
+    "merchant": "Panera",
+    "date": "2026-04-02"
+  },
+  {
+    "id": "tx_0131",
+    "userId": "user_001",
+    "amount": 10.26,
+    "category": "coffee",
+    "merchant": "Starbucks",
+    "date": "2026-04-03"
+  },
+  {
+    "id": "tx_0151",
+    "userId": "user_002",
+    "amount": 96.71,
+    "category": "groceries",
+    "merchant": "Costco",
+    "date": "2026-04-03"
+  },
+  {
+    "id": "tx_0215",
+    "userId": "user_002",
+    "amount": 47.06,
+    "category": "gas",
+    "merchant": "Chevron",
+    "date": "2026-04-03"
+  },
+  {
+    "id": "tx_0015",
+    "userId": "user_001",
+    "amount": 103.77,
+    "category": "groceries",
+    "merchant": "Safeway",
+    "date": "2026-04-04"
+  },
+  {
+    "id": "tx_0279",
+    "userId": "user_002",
+    "amount": 27.54,
+    "category": "entertainment",
+    "merchant": "AMC",
+    "date": "2026-04-04"
+  },
+  {
+    "id": "tx_0309",
+    "userId": "user_002",
+    "amount": 8.48,
+    "category": "coffee",
+    "merchant": "Blue Bottle",
+    "date": "2026-04-04"
+  },
+  {
+    "id": "tx_0031",
+    "userId": "user_001",
+    "amount": 65.39,
+    "category": "restaurants",
+    "merchant": "Chipotle",
+    "date": "2026-04-05"
+  },
+  {
+    "id": "tx_0043",
+    "userId": "user_001",
+    "amount": 23.85,
+    "category": "restaurants",
+    "merchant": "Panera",
+    "date": "2026-04-05"
+  },
+  {
+    "id": "tx_0177",
+    "userId": "user_002",
+    "amount": 125.25,
+    "category": "groceries",
+    "merchant": "Trader Joe's",
+    "date": "2026-04-05"
+  },
+  {
+    "id": "tx_0066",
+    "userId": "user_001",
+    "amount": 22.38,
+    "category": "gas",
+    "merchant": "Shell",
+    "date": "2026-04-06"
+  },
+  {
+    "id": "tx_0153",
+    "userId": "user_002",
+    "amount": 122.18,
+    "category": "groceries",
+    "merchant": "Safeway",
+    "date": "2026-04-06"
+  },
+  {
+    "id": "tx_0181",
+    "userId": "user_002",
+    "amount": 67.15,
+    "category": "restaurants",
+    "merchant": "Cheesecake Factory",
+    "date": "2026-04-06"
+  },
+  {
+    "id": "tx_0260",
+    "userId": "user_002",
+    "amount": 202.54,
+    "category": "utilities",
+    "merchant": "Comcast",
+    "date": "2026-04-06"
+  },
+  {
+    "id": "tx_0285",
+    "userId": "user_002",
+    "amount": 14.87,
+    "category": "entertainment",
+    "merchant": "AMC",
+    "date": "2026-04-06"
+  },
+  {
+    "id": "tx_0103",
+    "userId": "user_001",
+    "amount": 122.2,
+    "category": "utilities",
+    "merchant": "AT&T",
+    "date": "2026-04-07"
+  },
+  {
+    "id": "tx_0135",
+    "userId": "user_001",
+    "amount": 7.85,
+    "category": "coffee",
+    "merchant": "Starbucks",
+    "date": "2026-04-07"
+  },
+  {
+    "id": "tx_0142",
+    "userId": "user_001",
+    "amount": 11.46,
+    "category": "coffee",
+    "merchant": "Starbucks",
+    "date": "2026-04-07"
+  },
+  {
+    "id": "tx_0184",
+    "userId": "user_002",
+    "amount": 58.07,
+    "category": "restaurants",
+    "merchant": "Sweetgreen",
+    "date": "2026-04-07"
+  },
+  {
+    "id": "tx_0265",
+    "userId": "user_002",
+    "amount": 142.81,
+    "category": "utilities",
+    "merchant": "Verizon",
+    "date": "2026-04-07"
+  },
+  {
+    "id": "tx_0300",
+    "userId": "user_002",
+    "amount": 7.53,
+    "category": "coffee",
+    "merchant": "Peet's",
+    "date": "2026-04-07"
+  },
+  {
+    "id": "tx_0317",
+    "userId": "user_002",
+    "amount": 6.43,
+    "category": "coffee",
+    "merchant": "Blue Bottle",
+    "date": "2026-04-07"
+  },
+  {
+    "id": "tx_0004",
+    "userId": "user_001",
+    "amount": 102.31,
+    "category": "groceries",
+    "merchant": "Trader Joe's",
+    "date": "2026-04-08"
+  },
+  {
+    "id": "tx_0081",
+    "userId": "user_001",
+    "amount": 22.7,
+    "category": "gas",
+    "merchant": "Shell",
+    "date": "2026-04-08"
+  },
+  {
+    "id": "tx_0101",
+    "userId": "user_001",
+    "amount": 146.84,
+    "category": "utilities",
+    "merchant": "Comcast",
+    "date": "2026-04-08"
+  },
+  {
+    "id": "tx_0289",
+    "userId": "user_002",
+    "amount": 21.85,
+    "category": "entertainment",
+    "merchant": "Netflix",
+    "date": "2026-04-08"
+  },
+  {
+    "id": "tx_0091",
+    "userId": "user_001",
+    "amount": 122.46,
+    "category": "utilities",
+    "merchant": "Verizon",
+    "date": "2026-04-09"
+  },
+  {
+    "id": "tx_0162",
+    "userId": "user_002",
+    "amount": 113.42,
+    "category": "groceries",
+    "merchant": "Safeway",
+    "date": "2026-04-09"
+  },
+  {
+    "id": "tx_0169",
+    "userId": "user_002",
+    "amount": 109.45,
+    "category": "groceries",
+    "merchant": "Costco",
+    "date": "2026-04-09"
+  },
+  {
+    "id": "tx_0305",
+    "userId": "user_002",
+    "amount": 10.56,
+    "category": "coffee",
+    "merchant": "Blue Bottle",
+    "date": "2026-04-09"
+  },
+  {
+    "id": "tx_0079",
+    "userId": "user_001",
+    "amount": 19.08,
+    "category": "gas",
+    "merchant": "Chevron",
+    "date": "2026-04-10"
+  },
+  {
+    "id": "tx_0167",
+    "userId": "user_002",
+    "amount": 124.47,
+    "category": "groceries",
+    "merchant": "Safeway",
+    "date": "2026-04-10"
+  },
+  {
+    "id": "tx_0291",
+    "userId": "user_002",
+    "amount": 20.95,
+    "category": "entertainment",
+    "merchant": "Ticketmaster",
+    "date": "2026-04-10"
+  },
+  {
+    "id": "tx_0001",
+    "userId": "user_001",
+    "amount": 103.23,
+    "category": "groceries",
+    "merchant": "Trader Joe's",
+    "date": "2026-04-11"
+  },
+  {
+    "id": "tx_0014",
+    "userId": "user_001",
+    "amount": 119.75,
+    "category": "groceries",
+    "merchant": "Trader Joe's",
+    "date": "2026-04-11"
+  },
+  {
+    "id": "tx_0049",
+    "userId": "user_001",
+    "amount": 59.62,
+    "category": "restaurants",
+    "merchant": "Chipotle",
+    "date": "2026-04-11"
+  },
+  {
+    "id": "tx_0175",
+    "userId": "user_002",
+    "amount": 125.32,
+    "category": "groceries",
+    "merchant": "Whole Foods",
+    "date": "2026-04-11"
+  },
+  {
+    "id": "tx_0308",
+    "userId": "user_002",
+    "amount": 13.27,
+    "category": "coffee",
+    "merchant": "Peet's",
+    "date": "2026-04-11"
+  },
+  {
+    "id": "tx_0040",
+    "userId": "user_001",
+    "amount": 70.09,
+    "category": "restaurants",
+    "merchant": "Olive Garden",
+    "date": "2026-04-12"
+  },
+  {
+    "id": "tx_0052",
+    "userId": "user_001",
+    "amount": 33.95,
+    "category": "restaurants",
+    "merchant": "Chipotle",
+    "date": "2026-04-12"
+  },
+  {
+    "id": "tx_0144",
+    "userId": "user_001",
+    "amount": 7.71,
+    "category": "coffee",
+    "merchant": "Peet's",
+    "date": "2026-04-12"
+  },
+  {
+    "id": "tx_0157",
+    "userId": "user_002",
+    "amount": 73.97,
+    "category": "groceries",
+    "merchant": "Whole Foods",
+    "date": "2026-04-12"
+  },
+  {
+    "id": "tx_0132",
+    "userId": "user_001",
+    "amount": 11.65,
+    "category": "coffee",
+    "merchant": "Peet's",
+    "date": "2026-04-13"
+  },
+  {
+    "id": "tx_0191",
+    "userId": "user_002",
+    "amount": 54.29,
+    "category": "restaurants",
+    "merchant": "Chipotle",
+    "date": "2026-04-13"
+  },
+  {
+    "id": "tx_0252",
+    "userId": "user_002",
+    "amount": 146.16,
+    "category": "utilities",
+    "merchant": "AT&T",
+    "date": "2026-04-13"
+  },
+  {
+    "id": "tx_0029",
+    "userId": "user_001",
+    "amount": 98.02,
+    "category": "groceries",
+    "merchant": "Trader Joe's",
+    "date": "2026-04-14"
+  },
+  {
+    "id": "tx_0114",
+    "userId": "user_001",
+    "amount": 52.75,
+    "category": "entertainment",
+    "merchant": "Ticketmaster",
+    "date": "2026-04-14"
+  },
+  {
+    "id": "tx_0194",
+    "userId": "user_002",
+    "amount": 61.6,
+    "category": "restaurants",
+    "merchant": "Sweetgreen",
+    "date": "2026-04-14"
+  },
+  {
+    "id": "tx_0203",
+    "userId": "user_002",
+    "amount": 45.14,
+    "category": "restaurants",
+    "merchant": "Sweetgreen",
+    "date": "2026-04-14"
+  },
+  {
+    "id": "tx_0010",
+    "userId": "user_001",
+    "amount": 113.04,
+    "category": "groceries",
+    "merchant": "Costco",
+    "date": "2026-04-15"
+  },
+  {
+    "id": "tx_0070",
+    "userId": "user_001",
+    "amount": 26.7,
+    "category": "gas",
+    "merchant": "Exxon",
+    "date": "2026-04-15"
+  },
+  {
+    "id": "tx_0100",
+    "userId": "user_001",
+    "amount": 149.08,
+    "category": "utilities",
+    "merchant": "PG&E",
+    "date": "2026-04-16"
+  },
+  {
+    "id": "tx_0137",
+    "userId": "user_001",
+    "amount": 13.35,
+    "category": "coffee",
+    "merchant": "Blue Bottle",
+    "date": "2026-04-16"
+  },
+  {
+    "id": "tx_0024",
+    "userId": "user_001",
+    "amount": 90.1,
+    "category": "groceries",
+    "merchant": "Costco",
+    "date": "2026-04-17"
+  },
+  {
+    "id": "tx_0061",
+    "userId": "user_001",
+    "amount": 48.46,
+    "category": "restaurants",
+    "merchant": "Olive Garden",
+    "date": "2026-04-17"
+  },
+  {
+    "id": "tx_0145",
+    "userId": "user_001",
+    "amount": 10.58,
+    "category": "coffee",
+    "merchant": "Blue Bottle",
+    "date": "2026-04-17"
+  },
+  {
+    "id": "tx_0198",
+    "userId": "user_002",
+    "amount": 54.3,
+    "category": "restaurants",
+    "merchant": "Sweetgreen",
+    "date": "2026-04-17"
+  },
+  {
+    "id": "tx_0262",
+    "userId": "user_002",
+    "amount": 147.86,
+    "category": "utilities",
+    "merchant": "Verizon",
+    "date": "2026-04-17"
+  },
+  {
+    "id": "tx_0268",
+    "userId": "user_002",
+    "amount": 24.97,
+    "category": "entertainment",
+    "merchant": "Spotify",
+    "date": "2026-04-17"
+  },
+  {
+    "id": "tx_0270",
+    "userId": "user_002",
+    "amount": 14.24,
+    "category": "entertainment",
+    "merchant": "AMC",
+    "date": "2026-04-17"
+  },
+  {
+    "id": "tx_0092",
+    "userId": "user_001",
+    "amount": 121.55,
+    "category": "utilities",
+    "merchant": "AT&T",
+    "date": "2026-04-18"
+  },
+  {
+    "id": "tx_0189",
+    "userId": "user_002",
+    "amount": 54.66,
+    "category": "restaurants",
+    "merchant": "Chipotle",
+    "date": "2026-04-18"
+  },
+  {
+    "id": "tx_0311",
+    "userId": "user_002",
+    "amount": 8.99,
+    "category": "coffee",
+    "merchant": "Starbucks",
+    "date": "2026-04-18"
+  },
+  {
+    "id": "tx_0125",
+    "userId": "user_001",
+    "amount": 21.6,
+    "category": "entertainment",
+    "merchant": "AMC",
+    "date": "2026-04-19"
+  },
+  {
+    "id": "tx_0236",
+    "userId": "user_002",
+    "amount": 189.18,
+    "category": "utilities",
+    "merchant": "AT&T",
+    "date": "2026-04-19"
+  },
+  {
+    "id": "tx_0284",
+    "userId": "user_002",
+    "amount": 32.41,
+    "category": "entertainment",
+    "merchant": "AMC",
+    "date": "2026-04-19"
+  },
+  {
+    "id": "tx_0233",
+    "userId": "user_002",
+    "amount": 53.56,
+    "category": "gas",
+    "merchant": "Exxon",
+    "date": "2026-04-20"
+  },
+  {
+    "id": "tx_0063",
+    "userId": "user_001",
+    "amount": 20.62,
+    "category": "gas",
+    "merchant": "Shell",
+    "date": "2026-04-21"
+  },
+  {
+    "id": "tx_0076",
+    "userId": "user_001",
+    "amount": 31.21,
+    "category": "gas",
+    "merchant": "Exxon",
+    "date": "2026-04-21"
+  },
+  {
+    "id": "tx_0077",
+    "userId": "user_001",
+    "amount": 20.86,
+    "category": "gas",
+    "merchant": "Shell",
+    "date": "2026-04-21"
+  },
+  {
+    "id": "tx_0269",
+    "userId": "user_002",
+    "amount": 18.79,
+    "category": "entertainment",
+    "merchant": "Netflix",
+    "date": "2026-04-22"
+  },
+  {
+    "id": "tx_0282",
+    "userId": "user_002",
+    "amount": 3.43,
+    "category": "entertainment",
+    "merchant": "Spotify",
+    "date": "2026-04-22"
+  },
+  {
+    "id": "tx_0118",
+    "userId": "user_001",
+    "amount": 31.53,
+    "category": "entertainment",
+    "merchant": "Netflix",
+    "date": "2026-04-23"
+  },
+  {
+    "id": "tx_0256",
+    "userId": "user_002",
+    "amount": 214.09,
+    "category": "utilities",
+    "merchant": "PG&E",
+    "date": "2026-04-23"
+  },
+  {
+    "id": "tx_0273",
+    "userId": "user_002",
+    "amount": 26.26,
+    "category": "entertainment",
+    "merchant": "Spotify",
+    "date": "2026-04-23"
+  },
+  {
+    "id": "tx_0108",
+    "userId": "user_001",
+    "amount": 116.74,
+    "category": "utilities",
+    "merchant": "AT&T",
+    "date": "2026-04-24"
+  },
+  {
+    "id": "tx_0164",
+    "userId": "user_002",
+    "amount": 118.31,
+    "category": "groceries",
+    "merchant": "Costco",
+    "date": "2026-04-24"
+  },
+  {
+    "id": "tx_0247",
+    "userId": "user_002",
+    "amount": 162.51,
+    "category": "utilities",
+    "merchant": "Verizon",
+    "date": "2026-04-24"
+  },
+  {
+    "id": "tx_0266",
+    "userId": "user_002",
+    "amount": 189.1,
+    "category": "utilities",
+    "merchant": "AT&T",
+    "date": "2026-04-24"
+  },
+  {
+    "id": "tx_0276",
+    "userId": "user_002",
+    "amount": 30.87,
+    "category": "entertainment",
+    "merchant": "Spotify",
+    "date": "2026-04-24"
+  },
+  {
+    "id": "tx_0298",
+    "userId": "user_002",
+    "amount": 6.99,
+    "category": "coffee",
+    "merchant": "Peet's",
+    "date": "2026-04-24"
+  },
+  {
+    "id": "tx_0328",
+    "userId": "user_001",
+    "amount": 250.0,
+    "category": "restaurants",
+    "merchant": "Carbone",
+    "date": "2026-04-24"
+  },
+  {
+    "id": "tx_0032",
+    "userId": "user_001",
+    "amount": 56.49,
+    "category": "restaurants",
+    "merchant": "Chipotle",
+    "date": "2026-04-25"
+  },
+  {
+    "id": "tx_0082",
+    "userId": "user_001",
+    "amount": 13.25,
+    "category": "gas",
+    "merchant": "Shell",
+    "date": "2026-04-25"
+  },
+  {
+    "id": "tx_0154",
+    "userId": "user_002",
+    "amount": 100.13,
+    "category": "groceries",
+    "merchant": "Costco",
+    "date": "2026-04-25"
+  },
+  {
+    "id": "tx_0172",
+    "userId": "user_002",
+    "amount": 72.73,
+    "category": "groceries",
+    "merchant": "Safeway",
+    "date": "2026-04-25"
+  },
+  {
+    "id": "tx_0216",
+    "userId": "user_002",
+    "amount": 52.16,
+    "category": "gas",
+    "merchant": "Chevron",
+    "date": "2026-04-25"
+  },
+  {
+    "id": "tx_0060",
+    "userId": "user_001",
+    "amount": 61.28,
+    "category": "restaurants",
+    "merchant": "Panera",
+    "date": "2026-04-26"
+  },
+  {
+    "id": "tx_0297",
+    "userId": "user_002",
+    "amount": 5.44,
+    "category": "coffee",
+    "merchant": "Starbucks",
+    "date": "2026-04-26"
+  },
+  {
+    "id": "tx_0329",
+    "userId": "user_002",
+    "amount": 1200.0,
+    "category": "utilities",
+    "merchant": "Unknown Wire",
+    "date": "2026-04-26"
+  },
+  {
+    "id": "tx_0098",
+    "userId": "user_001",
+    "amount": 140.44,
+    "category": "utilities",
+    "merchant": "AT&T",
+    "date": "2026-04-27"
+  },
+  {
+    "id": "tx_0155",
+    "userId": "user_002",
+    "amount": 87.66,
+    "category": "groceries",
+    "merchant": "Trader Joe's",
+    "date": "2026-04-27"
+  },
+  {
+    "id": "tx_0195",
+    "userId": "user_002",
+    "amount": 37.02,
+    "category": "restaurants",
+    "merchant": "Panera",
+    "date": "2026-04-27"
+  },
+  {
+    "id": "tx_0251",
+    "userId": "user_002",
+    "amount": 215.87,
+    "category": "utilities",
+    "merchant": "Verizon",
+    "date": "2026-04-27"
+  },
+  {
+    "id": "tx_0283",
+    "userId": "user_002",
+    "amount": 23.06,
+    "category": "entertainment",
+    "merchant": "Spotify",
+    "date": "2026-04-27"
+  },
+  {
+    "id": "tx_0322",
+    "userId": "user_002",
+    "amount": 7.38,
+    "category": "coffee",
+    "merchant": "Blue Bottle",
+    "date": "2026-04-27"
+  },
+  {
+    "id": "tx_0324",
+    "userId": "user_002",
+    "amount": 5.42,
+    "category": "coffee",
+    "merchant": "Peet's",
+    "date": "2026-04-27"
+  },
+  {
+    "id": "tx_0182",
+    "userId": "user_002",
+    "amount": 37.54,
+    "category": "restaurants",
+    "merchant": "Olive Garden",
+    "date": "2026-04-28"
+  },
+  {
+    "id": "tx_0197",
+    "userId": "user_002",
+    "amount": 60.68,
+    "category": "restaurants",
+    "merchant": "Cheesecake Factory",
+    "date": "2026-04-28"
+  },
+  {
+    "id": "tx_0287",
+    "userId": "user_002",
+    "amount": 14.44,
+    "category": "entertainment",
+    "merchant": "Netflix",
+    "date": "2026-04-28"
+  },
+  {
+    "id": "tx_0327",
+    "userId": "user_001",
+    "amount": 890.0,
+    "category": "groceries",
+    "merchant": "Unknown Vendor",
+    "date": "2026-04-28"
+  },
+  {
+    "id": "tx_0280",
+    "userId": "user_002",
+    "amount": 38.18,
+    "category": "entertainment",
+    "merchant": "Ticketmaster",
+    "date": "2026-04-29"
+  },
+  {
+    "id": "tx_0325",
+    "userId": "user_002",
+    "amount": 7.3,
+    "category": "coffee",
+    "merchant": "Starbucks",
+    "date": "2026-04-29"
+  },
+  {
+    "id": "tx_0330",
+    "userId": "user_002",
+    "amount": 400.0,
+    "category": "entertainment",
+    "merchant": "VIP Tickets",
+    "date": "2026-04-29"
+  },
+  {
+    "id": "tx_0053",
+    "userId": "user_001",
+    "amount": 38.87,
+    "category": "restaurants",
+    "merchant": "Olive Garden",
+    "date": "2026-04-30"
+  }
+]
