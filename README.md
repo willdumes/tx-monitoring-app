@@ -2,6 +2,8 @@
 
 Per-user anomaly detection for personal financial transactions. Three-layer demo showing Python training, Node serving, and React rendering.
 
+![Transaction monitoring dashboard](docs/dashboard.png)
+
 ## Architecture
 
 - **`ml/`** - Python trainer. Computes per-user, per-category spending baselines (mean, std), exports `baselines.json`.
@@ -39,20 +41,28 @@ npm run dev   # http://localhost:5173
 
 Cloudflare Tunnel can share the local dashboard without deploying it. This is intended for short demos with the synthetic data in this repo.
 
+Terminal 1: API server
+
+```bash
+cd api
+npm run dev
+```
+
+Terminal 2: Cloudflare tunnel
+
 ```bash
 # One-time install
 brew install cloudflared
 
-# In a third terminal, alongside the API and web dev servers above:
 cloudflared tunnel --url http://localhost:5173
 # prints a public URL like https://random-words.trycloudflare.com
 ```
 
-Vite blocks unknown hostnames by default. If the tunnel page says the host is not allowed, restart the web dev server with the random hostname from the Cloudflare URL:
+Terminal 3: web server, using the random hostname from Terminal 2
 
 ```bash
 cd web
-__VITE_ADDITIONAL_SERVER_ALLOWED_HOSTS=random-words.trycloudflare.com npm run dev
+CLOUDFLARE_TUNNEL_HOST=random-words.trycloudflare.com npm run dev
 ```
 
 Do not commit random `trycloudflare.com` hostnames to source control. They change whenever the quick tunnel is recreated.
