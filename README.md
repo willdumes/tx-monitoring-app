@@ -38,7 +38,3 @@ npm run dev   # http://localhost:5173
 ## Why these layers
 
 The split mirrors how Python-trained, Node-served stacks run in fintech production. Python owns the iteration loop and the library ecosystem (scikit-learn, pandas, MLflow). Node owns request serving, low-latency JSON, and event-loop concurrency. The handoff is a static artifact regenerated on a cron, not a live RPC, which keeps the serving path simple and fast.
-
-## Status
-
-Phase 0: scaffolding only. See `AGENT.md` for design decisions and roadmap.

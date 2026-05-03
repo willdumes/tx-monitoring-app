@@ -28,7 +28,7 @@ interface AnomaliesResponse {
   anomalies: Anomaly[];
 }
 
-const API_BASE_URL = 'http://localhost:8787';
+const API_BASE_URL = '';
 const USERS: Array<{ id: UserId; label: string; relationship: string }> = [
   { id: 'user_001', label: 'User 1', relationship: 'Mom' },
   { id: 'user_002', label: 'User 2', relationship: 'Dad' },

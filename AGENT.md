@@ -4,13 +4,13 @@ Context for AI coding agents picking up this project mid flight.
 
 ## What this is
 
-A three-layer transaction monitoring app demonstrating a "Python trains, Node serves, React displays" architecture. Built as a portfolio project tied to a fintech / ML interview, framed around the use case of monitoring spending for anomalies.
+A three-layer transaction monitoring app demonstrating a "Python trains, Node serves, React displays" architecture. Built as a portfolio project tied to a ML interview, framed around the use case of monitoring spending for anomalies.
 
 **Product story:** an adult child opens a dashboard, picks "Mom", sees her recent transactions with anomalies highlighted ("$890 charge at unknown merchant on Jan 14, 4.2 standard deviations above her baseline").
 
 **Technical story:** Python computes per-user spending baselines offline and exports them as JSON. A Node/TS API loads the JSON at boot, scores live transactions against each user's baseline, and returns ranked anomalies. React renders.
 
-This is a learning-and-portfolio project, not production. Goals: ship a coherent end-to-end Python + Node + React demo, exercise the same TS toolchain drilled in `weather-cli/`, and produce a screen-shareable artifact for interviews.
+This is a learning-and-portfolio project, not production.
 
 ## Tech stack
 
